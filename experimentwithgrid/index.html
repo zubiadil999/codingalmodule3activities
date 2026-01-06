@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Bootstrap Responsive Grid</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        .box {
+            border: 1px solid black;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Responsive Layout Example</h1>
+    <p>Resize the browser window to see how columns change.</p>
+
+    <div class="row">
+        <div class="col-md-8 col-sm-4 box bg-danger text-white">
+            Column A
+        </div>
+        <div class="col-md-4 col-sm-8 box bg-info text-white">
+            Column B
+        </div>
+    </div>
+
+    <div class="row mt-2">
+        <div class="col-lg-6 col-md-8 box bg-warning">
+            Column C
+        </div>
+        <div class="col-lg-6 col-md-4 box bg-secondary text-white">
+            Column D
+        </div>
+    </div>
+
+    <div class="row mt-2 bg-light">
+        <div class="col-6 box">
+            Column E
+        </div>
+        <div class="col-6 box">
+            Column F
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
